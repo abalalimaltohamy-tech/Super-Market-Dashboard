@@ -1,7 +1,8 @@
 # Super Market Dashboard
 
 An interactive Microsoft Excel dashboard analyzing supermarket performance across sales, profit, cost, orders, quantity, average order value, branches, categories, products, and monthly order trends.
-![Super Market Dashboard](dashboard.jpg)
+![Super Market Dashboard](Screenshot_١٥٢٦٤٣_٢٠٢٦١٢٠٢.jpg)
+
 
 
 
